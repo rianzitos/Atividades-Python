@@ -1,0 +1,11 @@
+idade = int(16)
+altura = float(1.80)
+nome = str("Rian")
+estudante = bool(True)
+adulto = bool(False)
+
+print("Nome:", nome,end=", """)
+print("Idade:", idade,end=", """)
+print("Altura:", altura,end=", """)
+print("Estudante:", estudante,end=", """)
+print("Adulto:", adulto,end=",""")

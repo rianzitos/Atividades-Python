@@ -1,0 +1,3 @@
+Rian = 10
+Garro = 8
+Depay = 10
